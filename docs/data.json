@@ -3210,9 +3210,10 @@
  "bekleyenValorler": [],
  "eksikFonlar": [
   "GPI",
-  "GZH",
   "AES"
  ],
  "temaSwapOldu": true,
- "eksikGunler": []
+ "eksikGunler": [],
+ "sonDenemeZamani": 1796196665266,
+ "sonDenemeNo": 1
 }
