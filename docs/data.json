@@ -206,9 +206,9 @@
    "fiyat": 4.924448,
    "adet": 13684,
    "guncel": 67386.15,
-   "gunlukTL": 210.92,
-   "ayKarZarar": 913.84,
-   "yilKarZarar": 14345.55
+   "gunlukTL": 196.4,
+   "ayKarZarar": 899.2,
+   "yilKarZarar": 14330.9
   },
   {
    "kod": "AYR",
@@ -3190,15 +3190,15 @@
    "fiyat": 4.924448,
    "adet": 13684,
    "guncel": 67386.15,
-   "gunlukTL": 210.92,
-   "ayKarZarar": 913.84,
-   "yilKarZarar": 14345.55
+   "gunlukTL": 196.4,
+   "ayKarZarar": 899.2,
+   "yilKarZarar": 14330.9
   }
  ],
  "totals": {
-  "daily": 238.53,
-  "monthly": 1045.95,
-  "yearly": 36773.4
+  "daily": 224.01,
+  "monthly": 1031.31,
+  "yearly": 36758.75
  },
  "timestamp": 1797254804318,
  "tableDate": "2026-12-14",
