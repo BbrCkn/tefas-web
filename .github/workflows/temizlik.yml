@@ -1,0 +1,50 @@
+name: Eski Workflow Calismalarini Temizle
+
+on:
+  workflow_dispatch:
+    inputs:
+      kuru_calisma:
+        description: "true ise sadece listeler, HICBIR SEY SILMEZ"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "0 3 * * 0"   # her Pazar 03:00 UTC (TR 06:00)
+
+permissions:
+  actions: write   # calisma silmek icin gerekli
+  contents: read
+
+jobs:
+  temizle:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Son 14 gunden eski calismalari sil
+        env:
+          GH_TOKEN: ${{ github.token }}
+          KURU: ${{ inputs.kuru_calisma }}
+        run: |
+          SINIR=$(date -u -d '14 days ago' +%Y-%m-%d)
+          echo "Sinir tarih: $SINIR (bundan once olusturulan, bitmis calismalar silinecek)"
+
+          # Once TUM id'leri topla, sonra sil: silerken sayfalama kaymasin
+          gh api --paginate -X GET "repos/$GITHUB_REPOSITORY/actions/runs" \
+            -f per_page=100 -f status=completed -f created="<$SINIR" \
+            --jq '.workflow_runs[].id' > idler.txt
+
+          TOPLAM=$(wc -l < idler.txt)
+          echo "Silinecek calisma sayisi: $TOPLAM"
+
+          if [ "$KURU" = "true" ]; then
+            echo "KURU CALISMA: hicbir sey silinmedi."
+            exit 0
+          fi
+
+          SILINEN=0
+          while read -r id; do
+            if gh api -X DELETE "repos/$GITHUB_REPOSITORY/actions/runs/$id" --silent; then
+              SILINEN=$((SILINEN + 1))
+            else
+              echo "Silinemedi: $id"
+            fi
+          done < idler.txt
+          echo "Silinen: $SILINEN / $TOPLAM"
