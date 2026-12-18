@@ -23,14 +23,6 @@
   "ad": "YAPI KREDİ PORTFÖY BIST TEKNOLOJİ AĞIRLIK SINIRLAMALI ENDEKSİ HİSSE SENEDİ FONU ( HİSSE SENEDİ YOĞUN FON)",
   "valor": 2
  },
- "RBT": {
-  "ad": "ALBARAKA PORTFÖY KİRA SERTİFİKALARI  KATILIM FONU",
-  "valor": 1
- },
- "YHK": {
-  "ad": "YAPI KREDİ PORTFÖY KATILIM HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
-  "valor": 2
- },
  "OLE": {
   "ad": "OSMANLI PORTFÖY BİRİNCİ FON SEPETİ FONU",
   "valor": 2
@@ -47,10 +39,6 @@
   "ad": "YAPI KREDİ PORTFÖY ÖZEL SEKTÖR BORÇLANMA ARAÇLARI FONU",
   "valor": 1
  },
- "FYO": {
-  "ad": "QNB PORTFÖY ÖZEL SEKTÖR BORÇLANMA ARAÇLARI FONU",
-  "valor": 1
- },
  "ARE": {
   "ad": "İSTANBUL PORTFÖY YABANCI HİSSE SENEDİ FONU",
   "valor": 3
@@ -59,20 +47,8 @@
   "ad": "GARANTİ PORTFÖY ÖZEL SEKTÖR BORÇLANMA ARAÇLARI FONU",
   "valor": 1
  },
- "AYR": {
-  "ad": "AK PORTFÖY ÖZEL SEKTÖR BORÇLANMA ARAÇLARI (TL) FONU",
-  "valor": 1
- },
  "DBZ": {
   "ad": "DENİZ PORTFÖY ÖZEL SEKTÖR BORÇLANMA ARAÇLARI FONU",
-  "valor": 1
- },
- "OKT": {
-  "ad": "OYAK PORTFÖY BİRİNCİ BORÇLANMA ARAÇLARI FONU",
-  "valor": 1
- },
- "TOT": {
-  "ad": "TEB PORTFÖY ÖZEL SEKTÖR BORÇLANMA ARAÇLARI FONU",
   "valor": 1
  },
  "SGT": {
@@ -91,10 +67,6 @@
   "ad": "İŞ PORTFÖY SİBER GÜVENLİK TEKNOLOJİLERİ DEĞİŞKEN FON",
   "valor": 3
  },
- "IRT": {
-  "ad": "INVEO PORTFÖY TEKNOLOJİ DEĞİŞKEN FON",
-  "valor": 3
- },
  "KNJ": {
   "ad": "KUVEYT TÜRK PORTFÖY ENERJİ KATILIM FONU",
   "valor": 3
@@ -107,20 +79,8 @@
   "ad": "KUVEYT TÜRK PORTFÖY TEKNOLOJİ KATILIM FONU",
   "valor": 3
  },
- "MPK": {
-  "ad": "AKTİF PORTFÖY KİRA SERTİFİKASI KATILIM (TL) FONU",
-  "valor": 1
- },
- "YIT": {
-  "ad": "GARANTİ PORTFÖY YARI İLETKEN TEKNOLOJİLERİ DEĞİŞKEN FON",
-  "valor": 3
- },
  "ZBI": {
   "ad": "ZİRAAT PORTFÖY ÇOKLU VARLIK BİRİNCİ KATILIM FONU",
-  "valor": 2
- },
- "RBH": {
-  "ad": "ALBARAKA PORTFÖY KATILIM HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
   "valor": 2
  },
  "IAE": {
@@ -159,10 +119,6 @@
   "ad": "DENİZ PORTFÖY METAVERSE VE DİJİTAL YAŞAM TEKNOLOJİLERİ DEĞİŞKEN FON",
   "valor": 3
  },
- "YAY": {
-  "ad": "YAPI KREDİ PORTFÖY YABANCI TEKNOLOJİ SEKTÖRÜ HİSSE SENEDİ FONU",
-  "valor": 3
- },
  "IJC": {
   "ad": "İŞ PORTFÖY YARI İLETKEN TEKNOLOJİLERİ DEĞİŞKEN FON",
   "valor": 3
@@ -175,14 +131,6 @@
   "ad": "ENDEKS",
   "valor": 0
  },
- "ZPG": {
-  "ad": "ZİRAAT PORTFÖY KİRA SERTİFİKALARI (SUKUK) KATILIM FONU",
-  "valor": 1
- },
- "YJK": {
-  "ad": "YAPI KREDİ PORTFÖY ROBOTİK VE YARI İLETKEN TEKNOLOJİLERİ FON SEPETİ FONU",
-  "valor": 3
- },
  "KCV": {
   "ad": "KUVEYT TÜRK PORTFÖY ÇOKLU VARLIK KATILIM FONU",
   "valor": 2
@@ -191,17 +139,9 @@
   "ad": "TEB PORTFÖY BİRİNCİ DEĞİŞKEN FON",
   "valor": 2
  },
- "ITP": {
-  "ad": "İŞ PORTFÖY TEKNOLOJİ KARMA FON",
-  "valor": 3
- },
  "FNO": {
   "ad": "QNB PORTFÖY BİRİNCİ DEĞİŞKEN FON",
   "valor": 1
- },
- "OJT": {
-  "ad": "QNB PORTFÖY TEKNOLOJİ FON SEPETİ FONU",
-  "valor": 3
  },
  "IAT": {
   "ad": "İŞ PORTFÖY KİRA SERTİFİKALARI KATILIM (TL) FONU",
@@ -221,14 +161,6 @@
  },
  "GBG": {
   "ad": "INVEO PORTFÖY G-20 ÜLKELERİ YABANCI HİSSE SENEDİ FONU",
-  "valor": 3
- },
- "RTG": {
-  "ad": "ATA PORTFÖY ROBOTİK TEKNOLOJİLERİ DEĞİŞKEN FON",
-  "valor": 3
- },
- "IKL": {
-  "ad": "İŞ PORTFÖY SAĞLIK ŞİRKETLERİ KARMA FON",
   "valor": 3
  },
  "OPF": {
@@ -263,14 +195,6 @@
   "ad": "YAPI KREDİ PORTFÖY KİRA SERTİFİKALARI KATILIM FONU",
   "valor": 1
  },
- "GBV": {
-  "ad": "GARANTİ PORTFÖY BLOCKCHAİN TEKNOLOJİLERİ DEĞİŞKEN FON",
-  "valor": 3
- },
- "TMG": {
-  "ad": "İŞ PORTFÖY YABANCI HİSSE SENEDİ FONU",
-  "valor": 3
- },
  "SPT": {
   "ad": "AKTİF PORTFÖY KATILIM FON SEPETİ FONU",
   "valor": 2
@@ -279,20 +203,8 @@
   "ad": "GARANTİ PORTFÖY BİRİNCİ DEĞİŞKEN FON",
   "valor": 2
  },
- "YEF": {
-  "ad": "YAPI KREDİ PORTFÖY BIST 30 ENDEKSİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
-  "valor": 2
- },
- "ALC": {
-  "ad": "AK PORTFÖY KAR PAYI ÖDEYEN ŞİRKETLER HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
-  "valor": 2
- },
  "GPU": {
   "ad": "GARANTİ PORTFÖY ÜÇÜNCÜ DEĞİŞKEN FON",
-  "valor": 2
- },
- "GSP": {
-  "ad": "AZİMUT PORTFÖY PYŞ KAR PAYI ÖDEYEN HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
   "valor": 2
  },
  "DBB": {
@@ -303,17 +215,9 @@
   "ad": "ZİRAAT PORTFÖY TEMKİNLİ DEĞİŞKEN FON",
   "valor": 2
  },
- "ZFB": {
-  "ad": "AK PORTFÖY FİNTEK VE BLOKZİNCİRİ TEKNOLOJİLERİ DEĞİŞKEN FON",
-  "valor": 3
- },
  "HIZ": {
   "ad": "AZİMUT PORTFÖY DİNAMİK DEĞİŞKEN FON",
   "valor": 2
- },
- "GA1": {
-  "ad": "GARANTİ PORTFÖY BORÇLANMA ARAÇLARI FONU",
-  "valor": 1
  },
  "GBC": {
   "ad": "AZİMUT PORTFÖY YABANCI HİSSE SENEDİ FONU",
@@ -323,45 +227,17 @@
   "ad": "KUVEYT TÜRK PORTFÖY KIYMETLİ MADENLER KATILIM FONU",
   "valor": 1
  },
- "NJF": {
-  "ad": "NUROL PORTFÖY ALTIN KATILIM FONU",
-  "valor": 1
- },
- "KPU": {
-  "ad": "KUVEYT TÜRK PORTFÖY İKİNCİ KATILIM HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
-  "valor": 2
- },
- "OJK": {
-  "ad": "QNB PORTFÖY ALTIN FONU",
-  "valor": 1
- },
  "IDY": {
   "ad": "TEB PORTFÖY İKİNCİ DEĞİŞKEN FON",
-  "valor": 2
- },
- "AK3": {
-  "ad": "AK PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
-  "valor": 2
- },
- "OMG": {
-  "ad": "AZİMUT PORTFÖY İKİNCİ HİSSE SENEDİ FONU (HİSSE SENEDİ YOĞUN FON)",
   "valor": 2
  },
  "JET": {
   "ad": "ATA PORTFÖY HAVACILIK VE SAVUNMA TEKNOLOJİLERİ DEĞİŞKEN FON",
   "valor": 3
  },
- "HBF": {
-  "ad": "HSBC PORTFÖY ALTIN FONU",
-  "valor": 1
- },
  "DBA": {
   "ad": "DENİZ PORTFÖY ALTIN FONU",
   "valor": 1
- },
- "GAH": {
-  "ad": "GARANTİ PORTFÖY MUTLAK GETİRİ HEDEFLİ DEĞİŞKEN FON",
-  "valor": 2
  },
  "OPL": {
   "ad": "OSMANLI PORTFÖY İKİNCİ DEĞİŞKEN FON",
@@ -375,10 +251,6 @@
   "ad": "KUVEYT TÜRK PORTFÖY KİRA SERTİFİKALARI KATILIM (TL) FONU",
   "valor": 1
  },
- "DMG": {
-  "ad": "DENİZ PORTFÖY GÜMÜŞ FON SEPETİ FONU",
-  "valor": 3
- },
  "OVD": {
   "ad": "QNB PORTFÖY EMTİA FON SEPETİ FONU",
   "valor": 3
@@ -387,21 +259,9 @@
   "ad": "YAPI KREDİ PORTFÖY KARMA FON",
   "valor": 2
  },
- "YZG": {
-  "ad": "YAPI KREDİ PORTFÖY GÜMÜŞ FON SEPETİ FONU",
-  "valor": 3
- },
- "FI3": {
-  "ad": "QNB PORTFÖY BORÇLANMA ARAÇLARI FONU",
-  "valor": 1
- },
  "DSP": {
   "ad": "DENİZ PORTFÖY DENGELİ FON SEPETİ FONU",
   "valor": 3
- },
- "APT": {
-  "ad": "AK PORTFÖY ORTA VADELI BORÇLANMA ARAÇLARI FONU",
-  "valor": 1
  },
  "IPV": {
   "ad": "İŞ PORTFÖY EUROBOND BORÇLANMA ARAÇLARI (DÖVİZ) FONU",
@@ -419,10 +279,6 @@
   "ad": "YAPI KREDİ PORTFÖY İKİNCİ FON SEPETİ FONU",
   "valor": 3
  },
- "YLO": {
-  "ad": "YAPI KREDİ PORTFÖY ELEKTRİKLİ ARAÇLAR DEĞİŞKEN FON",
-  "valor": 3
- },
  "OFI": {
   "ad": "OYAK PORTFÖY İKİNCİ FON SEPETİ FONU",
   "valor": 2
@@ -434,10 +290,6 @@
  "ILZ": {
   "ad": "İŞ PORTFÖY TEMKİNLİ FON SEPETİ FONU",
   "valor": 3
- },
- "TI6": {
-  "ad": "İŞ PORTFÖY BORÇLANMA ARAÇLARI (TL) FONU",
-  "valor": 1
  },
  "PIL": {
   "ad": "ROTA PORTFÖY PİL TEKNOLOJİLERİ VE ENERJİ FON SEPETİ FONU",
@@ -463,29 +315,13 @@
   "ad": "İŞ PORTFÖY ELEKTRİKLİ ARAÇLAR KARMA FON",
   "valor": 3
  },
- "DBH": {
-  "ad": "DENİZ PORTFÖY EUROBOND (DÖVİZ) BORÇLANMA ARAÇLARI FONU",
-  "valor": 3
- },
  "IBB": {
   "ad": "İŞ PORTFÖY ATAK DEĞİŞKEN FON",
   "valor": 2
  },
- "YBE": {
-  "ad": "YAPI KREDİ PORTFÖY EUROBOND (DOLAR) BORÇLANMA ARAÇLARI FONU",
-  "valor": 3
- },
- "KKH": {
-  "ad": "İŞ PORTFÖY DENGELİ FON SEPETİ FONU",
-  "valor": 3
- },
  "GPA": {
   "ad": "GARANTİ PORTFÖY EUROBOND BORÇLANMA ARAÇLARI (DÖVİZ) FONU",
   "valor": 2
- },
- "IKP": {
-  "ad": "İŞ PORTFÖY YENİLENEBİLİR ENERJİ KARMA FON",
-  "valor": 3
  },
  "IPG": {
   "ad": "İŞ PORTFÖY ATAK FON SEPETİ FONU",
@@ -503,21 +339,9 @@
   "ad": "YAPI KREDİ PORTFÖY TEMİZ ENERJİ DEĞİŞKEN FONU",
   "valor": 3
  },
- "GZH": {
-  "ad": "GARANTİ PORTFÖY TEMİZ ENERJİ DEĞİŞKEN FON",
-  "valor": 3
- },
- "GVA": {
-  "ad": "GARANTİ PORTFÖY ELEKTRİKLİ VE OTONOM ARAÇLAR DEĞİŞKEN FON",
-  "valor": 3
- },
  "AES": {
   "ad": "AK PORTFÖY PETROL YABANCI BYF FON SEPETİ FONU",
   "valor": 3
- },
- "DDF": {
-  "ad": "DENİZ PORTFÖY DİNAMO HİSSE SENEDİ SERBEST (TL) FON (HİSSE SENEDİ YOĞUN FON)",
-  "valor": 2
  },
  "BRF": {
   "ad": "DENİZ PORTFÖY BİRİNCİ FON SEPETİ FONU",
@@ -527,10 +351,6 @@
   "ad": "YAPI KREDİ PORTFÖY ÇOKLU VARLIK DEĞİŞKEN FON",
   "valor": 2
  },
- "FBZ": {
-  "ad": "FİBA PORTFÖY TEKNOLOJİ SERBEST FON",
-  "valor": 3
- },
  "GBZ": {
   "ad": "AZİMUT PORTFÖY EMTİA FON SEPETİ FONU",
   "valor": 3
@@ -538,10 +358,6 @@
  "GMA": {
   "ad": "AZİMUT PORTFÖY BİRİNCİ DEĞİŞKEN FON",
   "valor": 2
- },
- "GUH": {
-  "ad": "GARANTİ PORTFÖY YABANCI TEKNOLOJİ HİSSE SENEDİ FONU",
-  "valor": 3
  },
  "GZG": {
   "ad": "GARANTİ PORTFÖY SAĞLIK VE GENETİK TEKNOLOJİLERİ DEĞİŞKEN FON",
@@ -559,10 +375,6 @@
   "ad": "İŞ PORTFÖY BLOCKCHAİN TEKNOLOJİLERİ KARMA FON",
   "valor": 3
  },
- "IUH": {
-  "ad": "INVEO PORTFÖY DÖNÜŞTÜRÜCÜ TEKNOLOJİLER FON SEPETİ FONU",
-  "valor": 3
- },
  "KDE": {
   "ad": "KUVEYT TÜRK PORTFÖY DENGELİ KATILIM FONU",
   "valor": 2
@@ -571,10 +383,6 @@
   "ad": "KUVEYT TÜRK PORTFÖY TEMKİNLİ KATILIM FONU",
   "valor": 1
  },
- "KTS": {
-  "ad": "KUVEYT TÜRK PORTFÖY KATILIM HİSSE SENEDİ SERBEST FON (HİSSE SENEDİ YOĞUN FON)",
-  "valor": 2
- },
  "KUD": {
   "ad": "KUVEYT TÜRK PORTFÖY DİNAMİK KATILIM FONU",
   "valor": 2
@@ -582,14 +390,6 @@
  "SSK": {
   "ad": "DENİZ PORTFÖY SAĞLIK SEKTÖRÜ DEĞİŞKEN FON",
   "valor": 2
- },
- "TEJ": {
-  "ad": "AZİMUT PORTFÖY TEKNOLOJİ FON SEPETİ FONU",
-  "valor": 3
- },
- "TFF": {
-  "ad": "TEB PORTFÖY AMERİKA TEKNOLOJİ YABANCI BYF FON SEPETİ FONU",
-  "valor": 4
  },
  "HLL": {
   "ad": "ZİRAAT PORTFÖY HALKBANK PARA PİYASASI (TL) FONU",

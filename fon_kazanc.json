@@ -35,15 +35,6 @@
   "son_uygulanan_kazanc": 0.0,
   "son_uygulanan_adet": 0
  },
- "RBT": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
  "BRG": {
   "ay": "2026-12",
   "ay_deger": 0.0,
@@ -63,15 +54,6 @@
   "son_uygulanan_adet": 0
  },
  "YBS": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "FYO": {
   "ay": "2026-12",
   "ay_deger": 0.0,
   "yil": "2026",
@@ -107,24 +89,6 @@
   "son_uygulanan_kazanc": 0.0,
   "son_uygulanan_adet": 0
  },
- "AYR": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "OKT": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
  "GYK": {
   "ay": "2026-12",
   "ay_deger": 0.0,
@@ -143,25 +107,7 @@
   "son_uygulanan_kazanc": 71.37,
   "son_uygulanan_adet": 13680
  },
- "TOT": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
  "TPF": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "MPK": {
   "ay": "2026-12",
   "ay_deger": 0.0,
   "yil": "2026",
@@ -224,15 +170,6 @@
   "son_uygulanan_kazanc": 0.0,
   "son_uygulanan_adet": 0
  },
- "ZPG": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
  "IDI": {
   "ay": "2026-12",
   "ay_deger": 0.0,
@@ -287,15 +224,6 @@
   "son_uygulanan_kazanc": 0.0,
   "son_uygulanan_adet": 0
  },
- "YHK": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
  "KPC": {
   "ay": "2026-12",
   "ay_deger": 0.0,
@@ -341,15 +269,6 @@
   "son_uygulanan_kazanc": 0.0,
   "son_uygulanan_adet": 0
  },
- "IKL": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
  "YFV": {
   "ay": "2026-12",
   "ay_deger": 0.0,
@@ -369,24 +288,6 @@
   "son_uygulanan_adet": 0
  },
  "CKF": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "IRT": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "TMG": {
   "ay": "2026-12",
   "ay_deger": 0.0,
   "yil": "2026",
@@ -422,15 +323,6 @@
   "son_uygulanan_kazanc": 0.0,
   "son_uygulanan_adet": 0
  },
- "GA1": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
  "IJZ": {
   "ay": "2026-12",
   "ay_deger": 0.0,
@@ -441,24 +333,6 @@
   "son_uygulanan_adet": 0
  },
  "END": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "ITP": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "YIT": {
   "ay": "2026-12",
   "ay_deger": 0.0,
   "yil": "2026",
@@ -512,24 +386,6 @@
   "son_uygulanan_kazanc": 0.0,
   "son_uygulanan_adet": 0
  },
- "RBH": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "FI3": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
  "BVV": {
   "ay": "2026-12",
   "ay_deger": 0.0,
@@ -549,24 +405,6 @@
   "son_uygulanan_adet": 0
  },
  "YDP": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "APT": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "YAY": {
   "ay": "2026-12",
   "ay_deger": 0.0,
   "yil": "2026",
@@ -629,15 +467,6 @@
   "son_uygulanan_kazanc": 0.0,
   "son_uygulanan_adet": 0
  },
- "YJK": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
  "IJC": {
   "ay": "2026-12",
   "ay_deger": 0.0,
@@ -653,15 +482,6 @@
   "yil": "2026",
   "yil_deger": 0.0,
   "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "GPI": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-14",
   "son_uygulanan_kazanc": 0.0,
   "son_uygulanan_adet": 0
  },
@@ -684,15 +504,6 @@
   "son_uygulanan_adet": 0
  },
  "TE3": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "TI6": {
   "ay": "2026-12",
   "ay_deger": 0.0,
   "yil": "2026",
@@ -728,34 +539,7 @@
   "son_uygulanan_kazanc": 0.0,
   "son_uygulanan_adet": 0
  },
- "OJT": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
  "EDU": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "GAH": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "ALC": {
   "ay": "2026-12",
   "ay_deger": 0.0,
   "yil": "2026",
@@ -791,24 +575,6 @@
   "son_uygulanan_kazanc": 0.0,
   "son_uygulanan_adet": 0
  },
- "YEF": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "RTG": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 342.28,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
  "GPU": {
   "ay": "2026-12",
   "ay_deger": 0.0,
@@ -818,34 +584,7 @@
   "son_uygulanan_kazanc": 0.0,
   "son_uygulanan_adet": 0
  },
- "GBV": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "GSP": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
  "OFI": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "DBH": {
   "ay": "2026-12",
   "ay_deger": 0.0,
   "yil": "2026",
@@ -864,42 +603,6 @@
   "son_uygulanan_adet": 0
  },
  "OIR": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "YBE": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "KPU": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "KKH": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "OMG": {
   "ay": "2026-12",
   "ay_deger": 0.0,
   "yil": "2026",
@@ -953,34 +656,7 @@
   "son_uygulanan_kazanc": 0.0,
   "son_uygulanan_adet": 0
  },
- "ZFB": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "AK3": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
  "YAC": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "DMG": {
   "ay": "2026-12",
   "ay_deger": 0.0,
   "yil": "2026",
@@ -1007,15 +683,6 @@
   "son_uygulanan_kazanc": 0.0,
   "son_uygulanan_adet": 0
  },
- "YZG": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 2333.81,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
  "KUT": {
   "ay": "2026-12",
   "ay_deger": 0.0,
@@ -1034,42 +701,6 @@
   "son_uygulanan_kazanc": 0.0,
   "son_uygulanan_adet": 0
  },
- "YLO": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "NJF": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "IKP": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 468.46,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "OJK": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 224.4,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
  "IPJ": {
   "ay": "2026-12",
   "ay_deger": 0.0,
@@ -1080,15 +711,6 @@
   "son_uygulanan_adet": 0
  },
  "DBA": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "HBF": {
   "ay": "2026-12",
   "ay_deger": 0.0,
   "yil": "2026",
@@ -1115,15 +737,6 @@
   "son_uygulanan_kazanc": 0.0,
   "son_uygulanan_adet": 0
  },
- "AFT": {
-  "ay": "2026-11",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-11-05",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
  "DYN": {
   "ay": "2026-12",
   "ay_deger": 0.0,
@@ -1133,25 +746,7 @@
   "son_uygulanan_kazanc": 0.0,
   "son_uygulanan_adet": 0
  },
- "GVA": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
  "YJH": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "GZH": {
   "ay": "2026-12",
   "ay_deger": 0.0,
   "yil": "2026",
@@ -1178,15 +773,6 @@
   "son_uygulanan_kazanc": 0.0,
   "son_uygulanan_adet": 0
  },
- "DDF": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 963.04,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
  "BRF": {
   "ay": "2026-12",
   "ay_deger": 0.0,
@@ -1205,15 +791,6 @@
   "son_uygulanan_kazanc": 0.0,
   "son_uygulanan_adet": 0
  },
- "FBZ": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
  "GBZ": {
   "ay": "2026-12",
   "ay_deger": 0.0,
@@ -1224,15 +801,6 @@
   "son_uygulanan_adet": 0
  },
  "GMA": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "GUH": {
   "ay": "2026-12",
   "ay_deger": 0.0,
   "yil": "2026",
@@ -1277,15 +845,6 @@
   "son_uygulanan_kazanc": 0.0,
   "son_uygulanan_adet": 0
  },
- "IUH": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
  "KDE": {
   "ay": "2026-12",
   "ay_deger": 0.0,
@@ -1304,15 +863,6 @@
   "son_uygulanan_kazanc": 0.0,
   "son_uygulanan_adet": 0
  },
- "KTS": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
  "KUD": {
   "ay": "2026-12",
   "ay_deger": 0.0,
@@ -1323,24 +873,6 @@
   "son_uygulanan_adet": 0
  },
  "SSK": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "TEJ": {
-  "ay": "2026-12",
-  "ay_deger": 0.0,
-  "yil": "2026",
-  "yil_deger": 0.0,
-  "son_uygulanan_tarih": "2026-12-18",
-  "son_uygulanan_kazanc": 0.0,
-  "son_uygulanan_adet": 0
- },
- "TFF": {
   "ay": "2026-12",
   "ay_deger": 0.0,
   "yil": "2026",
