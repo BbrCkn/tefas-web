@@ -26,8 +26,9 @@ from zoneinfo import ZoneInfo
 from pytefas import Crawler, TefasAPIError, TefasRateLimitError
 
 from puanlama_metrikleri import (
-    donemsel_getiriler, puanlama_motoru, tema_olustur,
+    donemsel_getiriler, puanlama_motoru,
 )
+from tema_kumeleme import tema_olustur
 import bbr_hesap
 
 try:
@@ -808,7 +809,8 @@ def main():
     print("Tema kumeleme calisiyor...")
     valorler = np.array([fon_listesi[k].get("valor") for k in kodlar], dtype=object)
     fiyat_91 = fiyat_full[:, :91]
-    tema_sonuc = dict(tema_olustur(fiyat_91, kodlar, valorler))
+    adlar = [fon_listesi[k].get("ad") for k in kodlar]
+    tema_sonuc = dict(tema_olustur(fiyat_91, kodlar, valorler, adlar))
 
     # --- Is gunu sayilari (TarihKontrol'un G216/G217 karsiligi) ---
     # tarih formati YYYY-MM-DD; ay/yil karsilastirmasi bugunku (en yeni) tarihe gore
