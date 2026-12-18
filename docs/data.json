@@ -3208,7 +3208,11 @@
   "yillik": 241
  },
  "bekleyenValorler": [],
- "eksikFonlar": [],
+ "eksikFonlar": [
+  "AES"
+ ],
  "temaSwapOldu": false,
- "eksikGunler": []
+ "eksikGunler": [],
+ "sonDenemeZamani": 1797579072298,
+ "sonDenemeNo": 1
 }
