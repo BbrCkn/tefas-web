@@ -2158,7 +2158,11 @@
   "yillik": 242
  },
  "bekleyenValorler": [],
- "eksikFonlar": [],
+ "eksikFonlar": [
+  "AES"
+ ],
  "temaSwapOldu": true,
- "eksikGunler": []
+ "eksikGunler": [],
+ "sonDenemeZamani": 1797838263739,
+ "sonDenemeNo": 1
 }
