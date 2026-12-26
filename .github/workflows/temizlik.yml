@@ -23,7 +23,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           KURU: ${{ inputs.kuru_calisma }}
         run: |
-          SINIR=$(date -u -d '7 days ago' +%Y-%m-%d) # Burayı değiştir
+          SINIR=$(date -u -d '5 days ago' +%Y-%m-%d) # Burayı değiştir
           echo "Sinir tarih: $SINIR (bundan once olusturulan, bitmis calismalar silinecek)"
 
           # Once TUM id'leri topla, sonra sil: silerken sayfalama kaymasin
