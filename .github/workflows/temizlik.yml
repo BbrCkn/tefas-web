@@ -18,7 +18,7 @@ jobs:
   temizle:
     runs-on: ubuntu-latest
     steps:
-      - name: Son 7 gunden eski calismalari sil
+      - name: Son 5 gunden eski calismalari sil
         env:
           GH_TOKEN: ${{ github.token }}
           KURU: ${{ inputs.kuru_calisma }}
