@@ -150,7 +150,7 @@ def eksik_metni(eksik: list, en_fazla: int = 8) -> str:
     return s + (f" +{len(eksik) - en_fazla}" if len(eksik) > en_fazla else "")
 
 
-def durum_bildir(tarih: str, eksik: list, yeni_gun_var_mi: bool, deneme_no) -> None:
+def durum_bildir(tarih: str, eksik: list, yeni_gun_var_mi: bool, deneme_no, kp_fonlar=()) -> None:
     """Gun sonu/tamamlanma bildirimi (sadece 1-5. deneme -- elle tetiklemede gitmez).
 
     - Gun ILK KEZ tamamlandiysa (yeni_gun_var_mi) "tamamlandi" gider; hangi denemede
@@ -168,6 +168,11 @@ def durum_bildir(tarih: str, eksik: list, yeni_gun_var_mi: bool, deneme_no) -> N
         if deneme_no == 5:
             bildirim_gonder(f"{tarih_tr(bugun)} için TEFAS'ta yeni veri yok "
                             f"(son veri: {tarih_tr(tarih)})")
+        return
+    # Yalnizca piyasasi kapali fonlar eksikse manuel islem gerekmez
+    if eksik and deneme_no == 5 and all(k in kp_fonlar for k in eksik):
+        bildirim_gonder(f"{tarih_tr(tarih)} Güncelleme tamamlandı. "
+                        f"Piyasa kapalı (KP): {eksik_metni(eksik)}")
         return
     if eksik and deneme_no == 5:
         bildirim_gonder(f"{tarih_tr(tarih)} {eksik_metni(eksik)} eksik "
@@ -231,7 +236,7 @@ def ay_yil_baslangici(tarih_str):
     return f"{yil}-{ay}-01", f"{yil}-01-01"
 
 
-def is_gunu_ekle(tarih_str, gun_sayisi):
+def is_gunu_ekle(tarih_str, gun_sayisi, tatil_gunleri=()):
     """tarih_str ('YYYY-MM-DD') uzerine gun_sayisi kadar IS GUNU (hafta
     sonu haric) ekler. Valor hesaplamasi icin (resmi tatiller dahil
     edilmiyor, yaklasik bir tahmindir)."""
@@ -239,7 +244,7 @@ def is_gunu_ekle(tarih_str, gun_sayisi):
     kalan = int(gun_sayisi)
     while kalan > 0:
         tarih += datetime.timedelta(days=1)
-        if tarih.weekday() < 5:  # 0-4 = Pazartesi-Cuma
+        if tarih.weekday() < 5 and tarih.isoformat() not in tatil_gunleri:  # hafta ici ve tatil degil
             kalan -= 1
     return tarih.strftime("%Y-%m-%d")
 
@@ -320,6 +325,28 @@ def eksik_gunu_excelden_doldur(fon_listesi: dict, fiyat_gecmisi: dict) -> None:
     wb.save(yol)
 
 
+def tatilleri_yukle() -> dict:
+    """tatiller.json yoksa ya da bozuksa bos doner -- pipeline eskisi gibi calisir."""
+    try:
+        return yukle("tatiller.json")
+    except FileNotFoundError:
+        return {}
+    except (ValueError, OSError) as e:
+        print(f"[Tatil UYARI] tatiller.json okunamadi, tatil kontrolu yapilmiyor: {e}")
+        return {}
+
+
+def piyasa_kapali_mi(kod: str, tarih: str, tatiller: dict) -> bool:
+    """Fonun bagli oldugu yabanci piyasa veri tarihinde ya da bir onceki hafta
+    ici gunde (yabanci fon fiyati bir gun geriden gelebilir) kapali miydi?"""
+    onceki = datetime.date.fromisoformat(tarih) - datetime.timedelta(days=1)
+    while onceki.weekday() >= 5:
+        onceki -= datetime.timedelta(days=1)
+    gunler = {tarih, onceki.isoformat()}
+    return any(gunler & set(tatiller.get(p, []))
+               for p in tatiller.get("fon_piyasa", {}).get(kod, []))
+
+
 def kaydet(veri, dosya):
     with open(KOK / dosya, "w", encoding="utf-8") as f:
         json.dump(veri, f, ensure_ascii=False, indent=1)
@@ -380,6 +407,14 @@ def bugunku_fiyatlari_cek(fon_kodlari: set, tarih: str):
 
 
 def main():
+    tatiller = tatilleri_yukle()
+    tr_tatil = set(tatiller.get("TR", []))
+    bugun_tr = datetime.datetime.now(ZoneInfo("Europe/Istanbul")).date().isoformat()
+    # Sadece zamanlanmis tetikler atlanir; elle calistirma tatilde de calisir.
+    if os.environ.get("TETIK_ZAMANI", "").strip() and bugun_tr in tr_tatil:
+        print(f"{bugun_tr} Turkiye'de tatil -> hicbir sey yapilmadan cikiliyor.")
+        return
+
     fon_listesi = yukle("fon_listesi.json")
     sabitler = yukle("sabitler.json")
     if SERENITY_SENKRON_AKTIF:
@@ -503,6 +538,13 @@ def main():
           f"-> {'YENI GUN' if yeni_gun_var_mi else 'henuz yeni veri yok, pencere kaydirilmayacak'}")
 
     eksik = [k for k in fon_listesi if k not in bugun_fiyat and k not in ("END", "BBR")]
+    # Yabanci piyasasi kapali oldugu icin fiyati gelmeyen fonlar da "eksik" sayilir
+    # (1-4. deneme bekler, 5. deneme eldeki fiyatlarla kapatir); tabloda gunluk
+    # sutununda KP gorunur.
+    kp_fonlar = [k for k in eksik if piyasa_kapali_mi(k, tarih, tatiller)]
+    if kp_fonlar:
+        print(f"Piyasa kapali (KP): {kp_fonlar}")
+
     # --- Deneme mantigi (TEK kaynak: cron-job.org) ---
     # 10:30=1, 11:00=2, 11:30=3, 13:00=4, 14:00=5. Deneme numarasi
     # DENEME_NO ile dogrudan gelir (cron-job.org payload: {"deneme": N}).
@@ -554,7 +596,7 @@ def main():
         if degisen_fon == 0:
             print("Gun zaten tamamlanmis (yeni gun yok, eksik fon yok, fiyat degismedi) "
                   "-> bu zamanlanmis calisma hicbir sey yapmadan cikiyor.")
-            durum_bildir(tarih, eksik, yeni_gun_var_mi, deneme_no)
+            durum_bildir(tarih, eksik, yeni_gun_var_mi, deneme_no, kp_fonlar)
             return
 
     # "onceki_gun_indeksi": END hesaplarken ve genel getiri karsilastirmalarinda
@@ -740,7 +782,7 @@ def main():
                 satilacak_adet = mevcut_adet
                 satis_tutari = round(satilacak_adet * fiyat_bugun_kod, 2)
                 valor_gun = fon_listesi.get(kod, {}).get("valor") or 0
-                hesaba_gecis = is_gunu_ekle(tarih, valor_gun)
+                hesaba_gecis = is_gunu_ekle(tarih, valor_gun, tr_tatil)
                 bekleyen_valorler.append({
                     "kod": kod, "tutar": satis_tutari,
                     "satis_tarihi": tarih, "hesaba_gecis_tarihi": hesaba_gecis,
@@ -887,6 +929,7 @@ def main():
             "ay6": round(float(donemsel["alti_aylik"][idx]), 4),
             "yil": round(float(donemsel["yillik"][idx]), 4),
             "tema": tema_sonuc.get(kod),
+            "kp": kod in kp_fonlar,  # yabanci piyasa kapali, fiyat yok
             "fiyat": round(fiyat_bugun, 6),  # site, PPF islemini aninda gostermek icin kullanir
             "adet": adet,             # elde tutulan pay adedi
             "guncel": guncel,         # elde tutulan fonun bugunku TL degeri (adet x fiyat)
@@ -928,14 +971,14 @@ def main():
         "bekleyenValorler": bekleyen_valorler,
         "eksikFonlar": eksik,
         "temaSwapOldu": tema_swap_oldu,
-        "eksikGunler": eksik_gunleri_bul(fiyat_gecmisi["tarihler"], eksik_gun_yoksay),
+        "eksikGunler": eksik_gunleri_bul(fiyat_gecmisi["tarihler"], list(eksik_gun_yoksay) + list(tr_tatil)),
     }
 
     kaydet(fiyat_gecmisi, "price_history.json")
     kaydet(yeni_rank, "onceki_rank.json")
     kaydet(data_json, "docs/data.json")
     print(f"Tamamlandi: {len(dashboard_funds)} fon icin docs/data.json yazildi.")
-    durum_bildir(tarih, eksik, yeni_gun_var_mi, deneme_no)
+    durum_bildir(tarih, eksik, yeni_gun_var_mi, deneme_no, kp_fonlar)
 
 
 if __name__ == "__main__":
